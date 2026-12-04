@@ -1,0 +1,29 @@
+{
+  "slug": "unified-sse-generation",
+  "artifact": "docs/superpowers/plans/2026-12-02-unified-sse-generation-plan.md",
+  "reviewers": 3,
+  "status": "closed",
+  "gateVerdict": "PASS",
+  "rounds": [
+    {
+      "round": 1,
+      "verdicts": { "feasibility": "FAIL", "completeness": "FAIL", "scope-alignment": "FAIL" },
+      "blockerCount": { "feasibility": 5, "completeness": 3, "scope-alignment": 2 },
+      "action": "fix fabricated paths, planner status source, interrupt mechanism, alembic head, chat_message read chain, edge tests; remove self-added image-ownership requirement (scope creep)"
+    },
+    {
+      "round": 2,
+      "verdicts": { "feasibility": "FAIL", "completeness": "FAIL", "scope-alignment": "FAIL" },
+      "blockerCount": { "feasibility": 2, "completeness": 1, "scope-alignment": 2 },
+      "action": "fix use-chat-session.ts path; retain plan return contract in WU6; drop image-ownership (user never asked, global list is existing behavior)"
+    },
+    {
+      "round": 3,
+      "verdicts": { "feasibility": "PASS", "completeness": "PASS", "scope-alignment": "PASS" },
+      "blockerCount": { "feasibility": 0, "completeness": 0, "scope-alignment": 0 },
+      "ruleDecision": "line 1: PASS — no blocker: yes findings; all three PASS",
+      "action": "present plan to user; ready for execution handoff"
+    }
+  ],
+  "notes": "Scope reviewers in rounds 1-2 flagged missing image-ownership isolation; this was a self-added requirement, not in the user's request ('落 asserts/image，刷新后左侧列表可见'). Orchestrator removed it per Common misreadings checklist (over-reading scope)."
+}

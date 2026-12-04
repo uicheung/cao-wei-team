@@ -1,0 +1,23 @@
+# External Tools Configuration
+# Enables cross-model review via OpenAI Codex CLI.
+# Gemini is disabled because the CLI is not installed on this machine.
+
+adapters:
+  codex:
+    enabled: true
+    timeout_seconds: 300
+    sandbox: none
+    auth_env_var: "OPENAI_API_KEY"
+  gemini:
+    enabled: false
+    timeout_seconds: 300
+    sandbox: none
+    auth_env_var: "GEMINI_API_KEY"
+
+routing:
+  default_implementer: "cheapest-available"
+  escalation_order: ["codex", "claude"]
+
+budget:
+  per_task_usd: 2.00
+  per_session_usd: 20.00

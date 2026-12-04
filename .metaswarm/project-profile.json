@@ -1,0 +1,31 @@
+{
+  "metaswarm_version": "1.0.0",
+  "distribution": "plugin",
+  "installed_at": "2026-11-26T08:50:47Z",
+  "updated_at": "2026-11-26T08:50:47Z",
+  "detection": {
+    "language": "Python",
+    "framework": "FastAPI",
+    "test_runner": "pytest",
+    "linter": "ruff",
+    "formatter": "ruff format",
+    "package_manager": "uv",
+    "type_checker": "pyright",
+    "ci": "GitHub Actions",
+    "git_hooks": "pre-commit"
+  },
+  "choices": {
+    "coverage_threshold": 80,
+    "external_tools": false,
+    "visual_review": false,
+    "ci_pipeline": false,
+    "git_hooks": false
+  },
+  "commands": {
+    "test": "uv run pytest",
+    "coverage": "uv run pytest --cov --cov-fail-under=80",
+    "lint": "uv run ruff check .",
+    "typecheck": "uv run pyright",
+    "format_check": "uv run ruff format --check ."
+  }
+}

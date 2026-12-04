@@ -1,0 +1,37 @@
+{
+  "$schema": "state-schema-v1",
+  "project": "cao-wei-team",
+  "title": "（待用户下达首个需求）",
+  "currentStage": "requirement",
+  "status": "idle",
+
+  "stages": {
+    "requirement": "pending",
+    "design": "pending",
+    "planning": "pending",
+    "red_test": "pending",
+    "green_test": "pending",
+    "refactor": "pending",
+    "review_verify": "pending"
+  },
+
+  "beads": {
+    "enabled": true,
+    "epicId": null,
+    "epicTitle": null,
+    "taskMap": {}
+  },
+
+  "tasks": [],
+
+  "activeAgents": [],
+  "blockers": [],
+  "rollbackLog": [],
+
+  "session": {
+    "lastRecoveredAt": null,
+    "recoveryHint": ""
+  },
+
+  "nextAction": "等待用户下达首个需求；下达后曹操执行 /metaswarm:start-task 或按 ORCHESTRATION.md 初始化 BEADS epic 并进入需求分析。"
+}

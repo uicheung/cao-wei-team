@@ -1,0 +1,38 @@
+{
+  "slug": "unified-sse-generation-design",
+  "occurrence": 1,
+  "artifact": "docs/superpowers/specs/2026-12-02-unified-sse-generation-design.md",
+  "reviewers": 6,
+  "status": "closed",
+  "gateVerdict": "APPROVED",
+  "confirmedThisSession": [
+    "A9 不需要审批：登录 JWT 摘要落库无需合规审批，按设计执行",
+    "C1 预览区无产物时不展示内容（空态），不回退 demo",
+    "C2 图片生成在右侧聊天区完成：意图识别→用户确认→落 asserts/image→刷新后左侧图片列表可见"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "verdicts": { "product-manager": "NEEDS_REVISION", "architect": "NEEDS_REVISION", "designer": "NEEDS_REVISION", "security-design": "NEEDS_REVISION", "ux-reviewer": "NEEDS_REVISION", "cto": "NEEDS_REVISION" },
+      "blockerCount": { "product-manager": 2, "architect": 3, "designer": 4, "security-design": 3, "ux-reviewer": 5, "cto": 7 },
+      "ruleDecision": "line 2: clarify — UX blocker needs_user=yes (C1/C2)",
+      "action": "user answered C1/C2 + A9; revised design doc"
+    },
+    {
+      "round": 2,
+      "verdicts": { "product-manager": "APPROVED", "architect": "APPROVED", "designer": "APPROVED", "security-design": "APPROVED", "ux-reviewer": "APPROVED", "cto": "APPROVED" },
+      "blockerCount": { "product-manager": 0, "architect": 0, "designer": 0, "security-design": 0, "ux-reviewer": 0, "cto": 0 },
+      "ruleDecision": "line 1: PASS — no blocker: yes findings; all six APPROVED",
+      "action": "advance to planning",
+      "followUps": [
+        "PM minor: 收益指标偏质量门禁，补业务结果指标（生成到可见耗时）",
+        "Architect minor: generation_artifact 补 user_id+thread_id 复合索引",
+        "Architect minor: DoneFrame 重复帧风险，明确由 handler 发并删旧固定帧",
+        "UX nit: flow→work unit 矩阵",
+        "UX minor: 确认卡焦点转移/回归",
+        "CTO nit: REFACTOR 步骤显式列举",
+        "CTO minor: A8/A10 判别联合与 mock 开关待用户显式裁决"
+      ]
+    }
+  ]
+}
